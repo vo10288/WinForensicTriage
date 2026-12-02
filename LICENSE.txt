@@ -1,0 +1,13 @@
+Copyright (c) 2026 Antonio Broi
+
+Permesso concesso per uso, studio, verifica e modifica in attività lecite e autorizzate.
+Il software è fornito "così com'è", senza garanzie. 
+Questo strumento è destinato ad attività tecniche autorizzate.
+L’utilizzatore è responsabile del rispetto della normativa,
+del perimetro del provvedimento e delle procedure applicabili.
+
+Permission is granted for use, study, examination, and modification within the scope of lawful and authorized activities.
+The software is provided "as is," without any warranties.
+This tool is intended for authorized technical activities.
+The user is responsible for compliance with applicable regulations,
+the scope of the authorization, and all relevant procedures.
